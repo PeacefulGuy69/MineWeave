@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "truck_count": 12,
+  "duration_s": 420.0,
+  "dt_s": 1.0,
+  "world_width_m": 240.0,
+  "world_height_m": 220.0,
+  "grid_resolution_m": 2.0,
+  "enable_rl_policy": true
+}
+

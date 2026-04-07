@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-mining-system"
+version = "1.0.0"
+description = "Dynamic multi-agent dump packing simulation for mining automation"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Autonomous Mining Team"}]
+dependencies = [
+  "numpy>=1.26",
+  "shapely>=2.0",
+  "matplotlib>=3.8",
+  "networkx>=3.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ams-run = "autonomous_mining_system.run_simulation:main"
+ams-gui = "autonomous_mining_system.gui:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
